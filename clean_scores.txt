@@ -1,0 +1,14 @@
+CLASSIFICATION REPORT
+==================================================
+              precision    recall  f1-score   support
+
+        Fire       0.96      0.96      0.96        50
+     No Fire       0.96      0.96      0.96        50
+
+    accuracy                           0.96       100
+   macro avg       0.96      0.96      0.96       100
+weighted avg       0.96      0.96      0.96       100
+
+==================================================
+
+

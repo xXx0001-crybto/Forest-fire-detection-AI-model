@@ -1,0 +1,11 @@
+torch
+torchvision
+fastapi
+uvicorn
+python-multipart
+gradio
+grad-cam
+Pillow
+numpy
+matplotlib
+tqdm
